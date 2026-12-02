@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://magrator.no
+Sitemap: https://magrator.no/sitemap.xml

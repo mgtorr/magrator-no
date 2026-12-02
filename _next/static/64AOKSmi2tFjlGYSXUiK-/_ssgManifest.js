@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fapper\u002F[slug]","\u002Fapper\u002F[slug]\u002Fbrukerstotte","\u002Fapper\u002F[slug]\u002Fpersonvern","\u002Fen\u002Fapps\u002F[slug]","\u002Fen\u002Fapps\u002F[slug]\u002Fprivacy","\u002Fen\u002Fapps\u002F[slug]\u002Fsupport"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
